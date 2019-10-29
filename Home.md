@@ -31,5 +31,5 @@
 | [알고리즘](https://github.com/Lee-hyuna/33-js-concepts-kr/wiki/알고리즘) |
 | [상속, 다형성, 코드의 재사용성](https://github.com/Lee-hyuna/33-js-concepts-kr/wiki/상속,-다형성,-코드의-재사용성) |
 | [설계 패턴](https://github.com/Lee-hyuna/33-js-concepts-kr/wiki/%EC%84%A4%EA%B3%84%ED%8C%A8%ED%84%B4) |
-| 부분 어플리케이션, 커링(Currying), Compose, Pipe |
+| [부분 어플리케이션, 커링(Currying), Compose, Pipe](https://github.com/Lee-hyuna/33-js-concepts-kr/wiki/부분-어플리케이션,-커링(Currying),-Compose,-Pipe) |
 | 클린 코드 |
