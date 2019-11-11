@@ -233,5 +233,4 @@ greeterArrow.greet(); // "Hello Ravi"
 
 현대 JavaScript에서 가장 좋은 방법은 언어가 실제로하는 일에주의를 기울이는 것입니다. 익숙한 것에 따라 항상 명확하지 않을 수도 있습니다. 그러나 작성중인 코드가 달성하려는 목표, 배포해야 할 위치 및 다음에 누가 수정해야하는지 생각해보십시오. 그런 다음 최선의 방법이 무엇인지 스스로 결정하십시오.   
 
-
-
+번역 페이지 주소 : https://www.sitepoint.com/modern-javascript-best-practices/
